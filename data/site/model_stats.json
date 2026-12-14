@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-13 07:59",
+ "built_at": "2026-12-14 07:17",
  "test_season": "2025-26",
  "test_games": 19832,
  "final_model": "blend: 0.6 * HistGB + 0.4 * Huber, clipped at 0",
@@ -16443,9 +16443,9 @@
  "live": {
   "season": "2026-27",
   "model": "deploy model, version 2 (trained 2018-19 to 2025-26, never saw this season)",
-  "stats_through": "2026-12-12",
-  "games": 5849,
-  "mae_model": 4.823,
+  "stats_through": "2026-12-13",
+  "games": 5944,
+  "mae_model": 4.825,
   "mae_model_v1": 4.827,
   "mae_baseline_l5": 5.255,
   "pct_within_5": 60.8,
@@ -16524,11 +16524,11 @@
     "week": 8,
     "week_start": "2026-12-07",
     "first_game": "2026-12-07",
-    "last_game": "2026-12-12",
-    "games": 447,
-    "mae_model": 4.777,
-    "mae_model_v1": 4.775,
-    "mae_baseline_l5": 5.097
+    "last_game": "2026-12-13",
+    "games": 542,
+    "mae_model": 4.802,
+    "mae_model_v1": 4.794,
+    "mae_baseline_l5": 5.123
    }
   ]
  },
@@ -16553,9 +16553,9 @@
   },
   "live": {
    "mae_v1": 4.827,
-   "mae_v2": 4.823,
+   "mae_v2": 4.825,
    "mae_baseline_l5": 5.255,
-   "games": 5849
+   "games": 5944
   },
   "reaves": {
    "example": "Luka Doncic, 2026-11-06 vs POR",

@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-23 11:01",
+ "built_at": "2026-12-24 05:20",
  "test_season": "2025-26",
  "test_games": 19832,
  "final_model": "blend: 0.6 * HistGB + 0.4 * Huber, clipped at 0",
@@ -16443,12 +16443,12 @@
  "live": {
   "season": "2026-27",
   "model": "deploy model, version 2 (trained 2018-19 to 2025-26, never saw this season)",
-  "stats_through": "2026-12-22",
-  "games": 7015,
-  "mae_model": 4.814,
-  "mae_model_v1": 4.82,
-  "mae_baseline_l5": 5.232,
-  "pct_within_5": 60.8,
+  "stats_through": "2026-12-23",
+  "games": 7249,
+  "mae_model": 4.819,
+  "mae_model_v1": 4.826,
+  "mae_baseline_l5": 5.235,
+  "pct_within_5": 60.7,
   "weeks": [
    {
     "week": 1,
@@ -16544,11 +16544,11 @@
     "week": 10,
     "week_start": "2026-12-21",
     "first_game": "2026-12-21",
-    "last_game": "2026-12-22",
-    "games": 198,
-    "mae_model": 4.85,
-    "mae_model_v1": 4.888,
-    "mae_baseline_l5": 5.152
+    "last_game": "2026-12-23",
+    "games": 432,
+    "mae_model": 4.92,
+    "mae_model_v1": 4.943,
+    "mae_baseline_l5": 5.255
    }
   ]
  },
@@ -16572,10 +16572,10 @@
    "note": "Version 1's 2025-26 score is the pre-committed result. Version 2 was built after that, and the questions behind it looked at some 2025-26 games, so its 2025-26 score is a second look. The live 2026-27 season is the clean check for version 2."
   },
   "live": {
-   "mae_v1": 4.82,
-   "mae_v2": 4.814,
-   "mae_baseline_l5": 5.232,
-   "games": 7015
+   "mae_v1": 4.826,
+   "mae_v2": 4.819,
+   "mae_baseline_l5": 5.235,
+   "games": 7249
   },
   "reaves": {
    "example": "Luka Doncic, 2026-11-06 vs POR",
